@@ -43,7 +43,7 @@ jobs:
         uses: $/.github/actions/setup
 
       - name: Run | Create Release Pull Request
-        uses: shun-shobon/easy-release@v0.3.0
+        uses: shun-shobon/easy-release@v0.4.0
         with:
           mode: prepare
           release-type: ${{ inputs.release_type }}
@@ -62,6 +62,6 @@ jobs:
           ref: ${{ github.event.pull_request.merge_commit_sha }}
 
       - name: Run | Publish Release
-        uses: shun-shobon/easy-release@v0.3.0
+        uses: shun-shobon/easy-release@v0.4.0
         with:
           mode: publish
