@@ -22,7 +22,7 @@
 		"@tsconfig/node24": "24.0.6",
 		"@tsconfig/strictest": "2.0.9",
 		"@types/node": "24.19.5",
-		"knip": "6.56.2",
+		"knip": "6.57.0",
 		"oxfmt": "0.83.0",
 		"oxlint": "1.98.0",
 		"oxlint-tsgolint": "7.1.2000",
